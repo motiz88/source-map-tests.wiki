@@ -3,7 +3,7 @@ These are bugs I know of that affect various versions of [`source-map`](https://
 ## Crash on null source in an indexed map
 
 | Affected versions | Unknown if affected | Known unaffected |
-|-|-|
+|-|-|-|
 |  0.5.0 <= x <= 0.6.1 | < 0.5.0 | >= 0.7.0 |
 
 | Version | Source code link |
@@ -26,7 +26,7 @@ The code should not crash. A `source` value of `null` should be left as-is.
 ## Corrupted source paths set in an indexed map
 
 | Affected versions | Unknown if affected | Known unaffected |
-|-|-|
+|-|-|-|
 |  0.7.0 <= x <= 0.7.3 | - | < 0.7.0, 0.8.0-beta.0 |
 
 | Version | Source code link |
@@ -52,7 +52,7 @@ The code should use the `source` field and build a set consisting only of paths 
 ## Crash on null name in an indexed map
 
 | Affected versions | Unknown if affected | Known unaffected |
-|-|-|
+|-|-|-|
 |  0.5.0 <= x <= 0.5.7 | < 0.5.0 | >= 0.6.0 |
 
 | Version | Source code link |
@@ -76,7 +76,7 @@ The code should not crash. A `name` value of `null` should be left as-is.
 ## Incorrect null check of name in an indexed map
 
 | Affected versions | Unknown if affected | Known unaffected |
-|-|-|
+|-|-|-|
 | 0.6.0 <= x <= 0.6.1 | - | <= 0.5.7, >= 0.7.0 |
 
 | Version | Source code link |
